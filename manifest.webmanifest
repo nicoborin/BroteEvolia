@@ -1,6 +1,6 @@
 {
-  "name": "Evolia · Control de salud del adolescente",
-  "short_name": "Evolia",
+  "name": "Brote · Control de salud del adolescente",
+  "short_name": "Brote",
   "description": "Arma la evolución del control de salud del adolescente para la historia clínica, con percentilos, alertas y documentos. Los datos no salen del dispositivo.",
   "lang": "es-AR",
   "start_url": "./",
