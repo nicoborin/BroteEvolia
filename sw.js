@@ -1,6 +1,6 @@
-/* Evolia · service worker. Al publicar una versión nueva, subí el número de CACHE.
+/* Brote · service worker (antes Evolia; las cachés conservan el prefijo "evolia-" para no romper instalaciones). Al publicar una versión nueva, subí el número de CACHE.
    Solo borra cachés propias ("evolia-"): comparte el dominio con otras apps. */
-const CACHE = "evolia-v4.10-1";
+const CACHE = "evolia-v4.11-1";
 const SHELL = [
   "./",
   "./index.html",
